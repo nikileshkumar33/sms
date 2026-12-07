@@ -1,0 +1,559 @@
+
+/* ==============================
+   GLOBAL RESET
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f3f6fc;
+    color: #243047;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+/* ==============================
+   MAIN CONTAINER
+============================== */
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #dbeafe;
+    font-size: 15px;
+}
+
+/* Navigation */
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.navigation button {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navigation button:hover {
+    background: white;
+    color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   HOME PAGE
+============================== */
+
+.home-page {
+    width: 90%;
+    max-width: 1100px;
+    margin: 65px auto;
+    text-align: center;
+    flex: 1;
+}
+
+.home-page > h2 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.home-page > p {
+    color: #64748b;
+    margin-bottom: 40px;
+}
+
+.home-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.home-card {
+    background: white;
+    padding: 38px 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(30, 64, 175, 0.08);
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+.home-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(30, 64, 175, 0.13);
+}
+
+.home-card h2 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.home-card h3 {
+    font-size: 21px;
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.home-card p {
+    color: #64748b;
+    line-height: 1.7;
+    min-height: 50px;
+    margin-bottom: 22px;
+}
+
+.home-card button,
+.empty-state button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.home-card button:hover,
+.empty-state button:hover {
+    background: #1d4ed8;
+}
+
+/* ==============================
+   PAGE HEADINGS
+============================== */
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    color: #172554;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* ==============================
+   REGISTRATION PAGE
+============================== */
+
+.registration-page {
+    width: 90%;
+    max-width: 650px;
+    margin: 45px auto;
+    flex: 1;
+}
+
+.registration-form {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(30, 64, 175, 0.08);
+    border: 1px solid #e2e8f0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 23px;
+}
+
+.form-group label {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 650;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    background: #fff;
+    color: #1e293b;
+    transition: 0.2s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.form-group input::placeholder {
+    color: #94a3b8;
+}
+
+/* Roll number information */
+
+.roll-info {
+    background: #eff6ff;
+    color: #1e40af;
+    border-left: 4px solid #2563eb;
+    padding: 15px;
+    border-radius: 7px;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 23px;
+}
+
+/* Register button */
+
+.register-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 650;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background: #1e40af;
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   STUDENTS LIST PAGE
+============================== */
+
+.students-page {
+    width: 94%;
+    max-width: 1250px;
+    margin: 45px auto;
+    flex: 1;
+}
+
+/* Department filter */
+
+.department-filter {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-bottom: 25px;
+    background: white;
+    padding: 18px 22px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.department-filter label {
+    font-weight: 650;
+    color: #334155;
+}
+
+.department-filter select {
+    min-width: 240px;
+    padding: 11px 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    background: white;
+    outline: none;
+    font-size: 14px;
+    color: #1e293b;
+}
+
+.department-filter select:focus {
+    border-color: #2563eb;
+}
+
+/* ==============================
+   TABLE
+============================== */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 25px rgba(30, 64, 175, 0.07);
+    border: 1px solid #e2e8f0;
+}
+
+table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+thead {
+    background: #1e3a8a;
+    color: white;
+}
+
+th {
+    padding: 17px 15px;
+    text-align: left;
+    font-size: 14px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+    color: #334155;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Department heading row */
+
+.department-row td {
+    background: #dbeafe;
+    color: #1e3a8a;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 14px 18px;
+}
+
+/* Roll number */
+
+td strong {
+    color: #2563eb;
+    background: #eff6ff;
+    padding: 6px 10px;
+    border-radius: 5px;
+    white-space: nowrap;
+}
+
+/* Delete button */
+
+.delete-btn {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 650;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    color: white;
+}
+
+/* ==============================
+   EMPTY STATE
+============================== */
+
+.empty-state {
+    background: white;
+    padding: 55px 20px;
+    text-align: center;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 6px 25px rgba(30, 64, 175, 0.05);
+}
+
+.empty-state h2 {
+    color: #1e3a8a;
+    margin-bottom: 12px;
+    font-size: 24px;
+}
+
+.empty-state p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* ==============================
+   MESSAGES
+============================== */
+
+.message {
+    padding: 13px 16px;
+    margin: 20px 0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.message.success {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #86efac;
+}
+
+.message.error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fca5a5;
+}
+
+.loading {
+    text-align: center;
+    padding: 35px;
+    color: #2563eb;
+    font-weight: 600;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    margin-top: auto;
+    background: #172554;
+    color: #dbeafe;
+    text-align: center;
+    padding: 19px;
+    font-size: 14px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 25px 15px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .navigation {
+        gap: 8px;
+    }
+
+    .navigation button {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+    .home-page {
+        margin: 40px auto;
+    }
+
+    .home-page > h2 {
+        font-size: 24px;
+    }
+
+    .home-cards {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .registration-page {
+        width: 92%;
+        margin: 35px auto;
+    }
+
+    .registration-form {
+        padding: 23px;
+    }
+
+    .page-heading h1 {
+        font-size: 24px;
+    }
+
+    .department-filter {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .department-filter select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .students-page {
+        width: 95%;
+        margin: 30px auto;
+    }
+
+    .table-container {
+        border-radius: 8px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .navigation button {
+        padding: 9px 10px;
+        font-size: 11px;
+    }
+
+    .registration-form {
+        padding: 18px;
+    }
+
+    .home-card {
+        padding: 28px 18px;
+    }
+}
